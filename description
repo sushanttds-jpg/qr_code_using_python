@@ -1,2 +1,3 @@
 Used qrcode pil module to successfully generate qr code.
 i suggest you to check the module first.
+pip install qrcode[pil]
