@@ -1,3 +1,6 @@
-Used qrcode pil module to successfully generate qr code.
-i suggest you to check the module first.
+### Installation
+
+To generate qr codes, ensure you have the `qrcode` library installed with PIL support:
+
+```bash
 pip install qrcode[pil]
