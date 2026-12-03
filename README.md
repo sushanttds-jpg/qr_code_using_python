@@ -1,12 +1,19 @@
 # 📱 Python QR Code Generator
 
-A simple, fast Python script to generate custom QR codes from any text or URL input.
+A small Python script that turns any text or URL into a QR code image.
 
-## ⚙️ Prerequisites
+## Install
 
-Before running the script, ensure you have the required library installed:
+```bash
+pip install -r requirements.txt
+```
 
-I suggest you to use this 👇
- 
- ```bash
-pip install "qrcode[pil]"
+## Run
+
+```bash
+python generate_qr.py
+```
+
+Type the text or URL when prompted. The QR code is saved as `image.png`.
+
+> The script is named `generate_qr.py`, not `qrcode.py`, because a file called `qrcode.py` would shadow the `qrcode` library.
