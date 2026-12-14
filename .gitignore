@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 .venv/
+image.png
+ci_check.png
