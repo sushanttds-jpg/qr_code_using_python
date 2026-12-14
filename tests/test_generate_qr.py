@@ -28,9 +28,8 @@ class TestMakeQr(unittest.TestCase):
     def test_empty_and_blank_text_are_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:
             for text in ["", "   ", "\n"]:
-                with self.subTest(text=repr(text)):
-                    with self.assertRaises(ValueError):
-                        generate_qr.make_qr(text, Path(tmp) / "x.png")
+                with self.subTest(text=repr(text)), self.assertRaises(ValueError):
+                    generate_qr.make_qr(text, Path(tmp) / "x.png")
             self.assertEqual(list(Path(tmp).iterdir()), [])
 
 
